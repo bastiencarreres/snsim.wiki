@@ -27,7 +27,6 @@ In addition, you can add space between subfield by adding a header (begin line w
 % #:ra:0.13 
 % @:dec:0.13
 
-
 ID01:ID02:ID03:ID04
 ID05:ID06:ID07:ID08
 ID09:ID10:ID11:ID12

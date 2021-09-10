@@ -1,5 +1,6 @@
 The input file is a .yml with the following structure:
 
+```yaml
 data:
     write_path: '/PATH/TO/OUTPUT'
     sim_name: 'NAME OF SIMULATION'
@@ -57,6 +58,7 @@ model_config:
      coord: [RA, Dec] # Direction of the dipole
      A: A_parameter # alpha dipole = A + B * cos(theta)
      B: B_parameter  
+```
 
     If you set end_day and duration, duration will be ignored
     If the name of bands in the db file doesn't match sncosmo bands you can use the key band_dic to translate filters names
